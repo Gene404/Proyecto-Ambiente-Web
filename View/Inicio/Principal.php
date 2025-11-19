@@ -1,5 +1,5 @@
 <?php
-  include_once $_SERVER['DOCUMENT_ROOT'] . '/RepoMN/View/LayoutInterno.php';
+  include_once $_SERVER['DOCUMENT_ROOT'] . '/Proyecto-Ambiente-Web/View/LayoutInterno.php';
 ?>
 
 <!DOCTYPE html>

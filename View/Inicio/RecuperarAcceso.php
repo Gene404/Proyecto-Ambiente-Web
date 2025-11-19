@@ -1,6 +1,6 @@
 <?php
-  include_once $_SERVER['DOCUMENT_ROOT'] . '/RepoMN/View/LayoutExterno.php';
-  include_once $_SERVER['DOCUMENT_ROOT'] . '/RepoMN/Controller/InicioController.php';
+  include_once $_SERVER['DOCUMENT_ROOT'] . '/Proyecto-Ambiente-Web/View/LayoutExterno.php';
+  include_once $_SERVER['DOCUMENT_ROOT'] . '/Proyecto-Ambiente-Web/Controller/InicioController.php';
 ?>
 
 <!DOCTYPE html>
